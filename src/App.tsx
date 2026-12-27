@@ -258,7 +258,7 @@ function App() {
               <p className="hero-description">I&apos;m Dasi Yasaswini, a developer exploring the space where clean interfaces, intelligent systems, and practical problem-solving meet.</p>
               <div className="hero-actions">
                 <a className="button button-primary" href="#projects">View my projects <ArrowDownRight size={17} /></a>
-                <a className="button button-ghost" href="/yasaswini_resume1.pdf" download>Download resume <Download size={17} /></a>
+                <a className="button button-ghost" href={`${import.meta.env.BASE_URL}yasaswini_resume1.pdf`} download>Download resume <Download size={17} /></a>
               </div>
               <div className="hero-meta">
                 <span><MapPin size={15} /> Location not listed</span>

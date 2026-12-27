@@ -27,9 +27,14 @@
 - Resume download button provided (file sourced from resume asset).
 - TypeScript easing typing tightened to satisfy build checks; production build and checks pass.
 - Social profile URLs (LinkedIn and GitHub, user-supplied) now wired into hero, contact, and footer with `target="_blank"`.
+- Deployed to GitHub Pages under repo `yasaswini251125/yasaswini-portfolio`; Vite `base` set to `/yasaswini-portfolio/` so assets resolve correctly on the subpath.
+- Resume asset link switched to use Vite's base URL (was domain-root-relative) so it works on Pages.
+- GitHub Actions workflow added: on push to `main`, install → build → upload `dist` → deploy to Pages (actions artifact/Pages flow). Existing design untouched.
+- Expected live URL: `https://yasaswini251125.github.io/yasaswini-portfolio/`.
 
 ## Open questions & assumptions
 
+- User must set GitHub Pages source to "GitHub Actions" after pushing to `main`; deployment not yet confirmed live.
 - Profile photo and resume content details (projects, certs, education) may need updating if the user provides newer material.
 - EmailJS credentials/service not yet integrated; form is wired for it.
 - Hero location previously placeholder — verify if still outstanding.
